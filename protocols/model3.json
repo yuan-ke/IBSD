@@ -1,0 +1,21 @@
+{
+  "master_seed": 2026,
+  "n_replications": 200,
+  "sample_sizes_per_class": [
+    10,
+    20,
+    40,
+    80
+  ],
+  "methods": [
+    "c_ibsd",
+    "f_ibsd"
+  ],
+  "conditions": [
+    "clean",
+    "blur",
+    "partial_occlusion",
+    "rotation",
+    "impulse_corruption"
+  ]
+}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ibsd-reproducibility"
+version = "1.0.1"
+description = "Reproducibility package for hierarchical-pivoted IBSD"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy==2.5.1",
+  "scipy==1.18.0",
+  "scikit-learn==1.9.0",
+  "pandas==3.0.1",
+  "matplotlib==3.11.1",
+  "torch==2.13.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.1.1"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

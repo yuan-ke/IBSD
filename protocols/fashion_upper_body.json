@@ -1,0 +1,61 @@
+{
+  "protocol_version": "post-jasa-fashion-upper-body-full-v1",
+  "master_seed": 2026,
+  "draw_seeds": [
+    1297454205,
+    1784690051,
+    606662282,
+    1563282226,
+    1943781572,
+    56731230,
+    1843517851,
+    1106284138,
+    2076535504,
+    1548783615,
+    380863076,
+    1003451238,
+    1829338299,
+    1365522150,
+    1616479867,
+    355781142,
+    795643814,
+    384259580,
+    762179164,
+    1401844680,
+    784857323,
+    253438000,
+    171429431,
+    1374203042,
+    1381800702,
+    1697624990,
+    1512746401,
+    211455621,
+    1975363171,
+    640600311
+  ],
+  "classes": {
+    "0": "T-shirt/top",
+    "2": "Pullover",
+    "4": "Coat",
+    "6": "Shirt"
+  },
+  "tasks": [
+    "T-shirt/top--Pullover",
+    "T-shirt/top--Coat",
+    "T-shirt/top--Shirt",
+    "Pullover--Coat",
+    "Pullover--Shirt",
+    "Coat--Shirt"
+  ],
+  "methods": [
+    "C-IBSD",
+    "F-IBSD",
+    "SVM",
+    "CNN"
+  ],
+  "n_draws": 30,
+  "n_train_per_class": 10,
+  "test_split": "fixed official Fashion-MNIST test split; 1000 images per class",
+  "svm": "raw standardized pixels; fixed C=1; fixed gamma=0.25/p; uncalibrated",
+  "task_selection": "all unordered pairs in the prespecified upper-body cluster"
+}

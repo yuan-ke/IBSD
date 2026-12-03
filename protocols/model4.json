@@ -1,0 +1,17 @@
+{
+  "master_seed": 2026,
+  "n_replications": 200,
+  "scenarios": [
+    "coarse",
+    "intermediate",
+    "fine",
+    "mixed"
+  ],
+  "methods": [
+    "c_ibsd",
+    "f_ibsd"
+  ],
+  "n_train_per_class": 20,
+  "n_test_per_class": 150,
+  "n_levels": 5
+}
